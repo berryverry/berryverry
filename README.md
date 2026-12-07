@@ -21,6 +21,7 @@
 <br>
 
 ### 🌱 What I'm interested in 🌱
-  ![MachineLearning](https://img.shields.io/badge/Machine%20Learning-ACC1FD.svg?style=for-the-badge)
-  ![DeepLearning](https://img.shields.io/badge/Deep%20Learning-F9D9D7.svg?style=for-the-badge)
+  ![AgenticAI](https://img.shields.io/badge/Agentic%20AI-ACC1FD.svg?style=for-the-badge)
+  ![MultimodalAI](https://img.shields.io/badge/Multimodal%20AI-F9D9D7.svg?style=for-the-badge)
+  ![VisionLanguageModels](https://img.shields.io/badge/Vision--Language%20Models-ACC1FD.svg?style=for-the-badge)
 <br><br>
